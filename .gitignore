@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+instance/session_key
+codemaster.db
+codemaster.db-shm
+codemaster.db-wal
+.env
